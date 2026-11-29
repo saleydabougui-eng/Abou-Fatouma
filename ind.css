@@ -1,0 +1,33 @@
+img {
+   width: 30vh;
+    display: inline;
+
+   
+   
+}
+
+
+.niamey{
+   color: red;
+    text-align: center;
+    font-weight: bolder;
+ font-size: x-large;
+ background-color: blue;
+ margin: 0 ;
+  width: 100vh;
+  justify-content: center;
+
+}
+.bienvenue {
+    color: blueviolet;
+    background-color: black;
+     width: 100vh;
+     margin: 0vh;
+     font-size: x-large;
+
+}
+.photo {
+    flex-direction: row;
+
+
+}
